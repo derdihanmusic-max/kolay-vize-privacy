@@ -1,0 +1,174 @@
+{
+ "schema_version": "1.0",
+ "project_name": "Noyansis ERP ornek",
+ "platform": "instagram_reels",
+ "fps": 30,
+ "fade_in": 0.2,
+ "fade_out": 0.6,
+ "text_style": {
+  "font": "Poppins-Bold",
+  "size": 64,
+  "color": "#FFFFFF",
+  "outline": 0,
+  "shadow": 3,
+  "background": "#0F4D38CC",
+  "position": "top",
+  "align": "center"
+ },
+ "assets": {
+  "erp_1": {
+   "src": "erp_1.png",
+   "type": "image"
+  },
+  "erp_2": {
+   "src": "erp_2.png",
+   "type": "image"
+  },
+  "erp_3": {
+   "src": "erp_3.png",
+   "type": "image"
+  },
+  "erp_4": {
+   "src": "erp_4.png",
+   "type": "image"
+  },
+  "erp_5": {
+   "src": "erp_5.png",
+   "type": "image"
+  },
+  "erp_6": {
+   "src": "erp_6.png",
+   "type": "image"
+  },
+  "erp_son": {
+   "src": "erp_son.png",
+   "type": "image"
+  },
+  "muzik": {
+   "src": "kurumsal.m4a",
+   "type": "audio"
+  }
+ },
+ "scenes": [
+  {
+   "asset": "erp_1",
+   "duration": 3.6,
+   "effect": {
+    "type": "pan_up",
+    "intensity": 0.05
+   },
+   "text": {
+    "content": "Muhasebe, e-Fatura, kantar ayrı ayrı mı?"
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.4
+   },
+   "fit": "cover"
+  },
+  {
+   "asset": "erp_2",
+   "duration": 3.2,
+   "effect": {
+    "type": "zoom_in",
+    "intensity": 0.05
+   },
+   "text": {
+    "content": "Açılışta bugünkü satış, tahsilat ve kritik stok."
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.4
+   },
+   "fit": "cover"
+  },
+  {
+   "asset": "erp_3",
+   "duration": 3.4,
+   "effect": {
+    "type": "pan_up",
+    "intensity": 0.05
+   },
+   "text": {
+    "content": "Mali müşavir modülü: fiş, yevmiye, muavin, mizan."
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.4
+   },
+   "fit": "cover"
+  },
+  {
+   "asset": "erp_4",
+   "duration": 3.0,
+   "effect": {
+    "type": "zoom_in",
+    "intensity": 0.05
+   },
+   "text": {
+    "content": "Cari ve ürün kartları tek listede."
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.4
+   },
+   "fit": "cover"
+  },
+  {
+   "asset": "erp_5",
+   "duration": 3.2,
+   "effect": {
+    "type": "zoom_in",
+    "intensity": 0.05
+   },
+   "text": {
+    "content": "Mal kabul ve kantar: tartım, kalite, kabul / red."
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.4
+   },
+   "fit": "cover"
+  },
+  {
+   "asset": "erp_6",
+   "duration": 3.2,
+   "effect": {
+    "type": "zoom_in",
+    "intensity": 0.05
+   },
+   "text": {
+    "content": "İnternet gidince durmaz: otomatik eşitleme."
+   },
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.4
+   },
+   "fit": "cover"
+  },
+  {
+   "asset": "erp_son",
+   "duration": 4.5,
+   "effect": {
+    "type": "zoom_out",
+    "intensity": 0.04
+   },
+   "fit": "cover"
+  }
+ ],
+ "audio": {
+  "music": {
+   "asset": "muzik",
+   "volume": 0.7,
+   "duck": false,
+   "fade_in": 0.4,
+   "fade_out": 1.5
+  }
+ },
+ "output": {
+  "format": "mp4",
+  "codec": "h264",
+  "quality": "high",
+  "filename": "noyansis-erp-ornek"
+ }
+}

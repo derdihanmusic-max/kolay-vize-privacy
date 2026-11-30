@@ -47,6 +47,15 @@ Noyansis: İzmir merkezli bağımsız yazılım stüdyosu. Windows için kurumsa
 - Özellikler: alınan ve verilen çekler için ibraz süresi takibi; senetler için vade ve protesto süresi hatırlatıcısı; kredi kartı hesap kesim ve kredi taksit planları; firma bazlı tahsilat ve ödeme nakit akış takvimi.
 - Ekran: yalnız site kartı ve simge. Gelene kadar temsili çizim + "temsili" notu.
 
+## Noyansis ERP (klasör: noyansis-erp)
+- Kaynak: kullanıcının 30 Kasım 2026'da gönderdiği uygulama ekran görüntüleri (demo şirket "Demo Yaş Meyve Sebze A.Ş."). Bu kartta yalnız ekranlarda GÖRÜNEN modüller var; ekranda olmayan özellik, fiyat, platform yazılmaz.
+- Kategori: Muhasebe ve işletme yönetimi (ERP). Şirket, şube ve dönem (yıl) bazında çalışır; kullanıcı ve rol yönetimi var.
+- Ekranlardaki modüller: Ana panel (bugünkü satış, bugünkü tahsilat, vadesi gelen alacak, kritik stok, açık tartım; hızlı işlemler: yeni satış faturası, tahsilat, mal kabul); Cari kartlar ve ürün/hizmet kartları; Kasa & Banka (nakit kasa, banka, POS, kredi kartı hesapları; POS valör); Krediler; Teminat mektupları; Çek-senet; Kur değerlemesi; Finans işlemleri ve raporları; İrsaliye; Fatura; e-Belge (e-Fatura / e-Arşiv, gelen e-fatura, kontör); Mali Müşavir Modülü (TDHP hesap planı, onay bekleyen 6xx/7xx gider hesabı talepleri, kod düzeni, eski kartları muhasebe hesabına toplu eşleme, açılış/mahsup/tahsil/tediye/kapanış fişleri, yevmiye, muavin, mizan, dönem kilidi); Hal ve Müstahsil (hal kayıtları, müstahsil faturası); Mal kabul ve kantar (araç kartları: plaka, dorse, şoför, sabit dara; kantar fişleri: 1. ve 2. tartım, kalite, kabul/red; kantar raporları: tartım defteri, fire, gün sonu); Yönetim (çevrimdışı çalışma: bağlantı yokken kayıt, otomatik eşitleme ve cihaz onayı; yönetici kontrol paneli; kullanıcı ve organizasyon; genel ayarlar); ekran, cari ve stok arama; menüde yıldızla favori.
+- Öne çıkan kitle (ekranlardan): muhasebe büroları / mali müşavirler ve hal, yaş meyve-sebze, kantarlı mal kabul yapan işletmeler.
+- Ekranlar: ekranlar/noyansis-erp/web_*.png (masaüstü/geniş ekran). Telefon çerçevesi yerine dizüstü/ekran çerçevesi kullanılır (sahneler_erp_ornek.py). Ekranlardaki demo IBAN ve tutarlar demodur; yakın planda öne çıkarılmaz.
+- Kullanıcının gönderdiği iki "NOYANSIS ERP" afişi (dizüstü maketli, üretilmiş görsel) videoda KULLANILMAZ; yalnız gerçek ekran görüntüleri kullanılır.
+- AÇIK BİLGİ (kullanıcıdan beklenir): satış/indirme yeri, platform (web/Windows/Android), fiyat, yayın durumu. Gelene kadar: CTA "Bilgi ve demo: noyansis.com", Google Play linki YOK, "indir/satın al" denmez, fiyat yazılmaz. Videoda ürün adı "NOYANSİS ERP".
+
 ## Golrunch (klasör: golrunch)
 - Kategori: Futbol ve basketbol maç analizi ("Golrunch · Odds Insight"). Google Play'de yayında: https://play.google.com/store/apps/details?id=com.macmercegi.mobile
 - Kullanıcının 2 Kasım 2026 tanımı: analiz uygulaması; maç istatistikleri, takım form durumu, maç öncesi analiz, lig ve puan durumu.
