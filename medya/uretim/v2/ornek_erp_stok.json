@@ -1,0 +1,188 @@
+{
+ "music": "/tmp/muzik/kurumsal.m4a",
+ "music_volume": 0.14,
+ "voice_speed": 0.88,
+ "brand": {
+  "backgrounds": {
+   "bright": [
+    "#FFFFFF",
+    "#E3F1EA"
+   ],
+   "light": [
+    "#F6F5F0",
+    "#E6F1EA"
+   ],
+   "green": [
+    "#1F7A5B",
+    "#0F4D38"
+   ]
+  },
+  "dark_backgrounds": [
+   "green"
+  ],
+  "head_on_light": "#0F4D38",
+  "head_on_dark": "#FFFFFF",
+  "accent": "#E8913A",
+  "on_accent": "#FFFFFF",
+  "caption_bg": "#0F4D38",
+  "card": "#FFFFFF",
+  "card_text": "#0F4D38"
+ },
+ "scenes": [
+  {
+   "bg": "bright",
+   "headline": "Depoda kaç koli var? Tahminle mi?",
+   "accent_words": [
+    "Tahminle"
+   ],
+   "vo": "Depoda ne kadar mal var? Defterden mi bakıyorsun, tahminle mi?",
+   "visual": {
+    "type": "cards",
+    "y": 640,
+    "h": 170,
+    "stagger": 0.55,
+    "items": [
+     {
+      "tag": "Defter",
+      "text": "kayıp sayfa",
+      "strike": true
+     },
+     {
+      "tag": "Excel",
+      "text": "ayrı ayrı dosya",
+      "strike": true
+     },
+     {
+      "tag": "Tahmin",
+      "text": "“bitmiştir”",
+      "strike": true
+     }
+    ]
+   }
+  },
+  {
+   "bg": "light",
+   "headline": "Ürün × depo, kesin miktar",
+   "accent_words": [
+    "kesin"
+   ],
+   "vo": "Noyansis'te stok durumu, ürün ve depo bazında kesinleşmiş miktarlarla önünde.",
+   "visual": {
+    "type": "shot",
+    "src": "../ekranlar/noyansis-erp/web_stok.png",
+    "crop": [
+     40,
+     110,
+     560,
+     460
+    ],
+    "width": 960,
+    "header": "#1F7A5B",
+    "highlight": [
+     44,
+     236,
+     560,
+     336
+    ]
+   }
+  },
+  {
+   "bg": "light",
+   "headline": "Giriş, çıkış, fire, sayım",
+   "accent_words": [
+    "fire,"
+   ],
+   "vo": "Devir, giriş, çıkış, fire, transfer ve sayım tek ekrandan.",
+   "visual": {
+    "type": "shot",
+    "src": "../ekranlar/noyansis-erp/web_stok.png",
+    "crop": [
+     40,
+     230,
+     560,
+     580
+    ],
+    "width": 960,
+    "header": "#1F7A5B",
+    "highlight": [
+     44,
+     355,
+     560,
+     453
+    ]
+   }
+  },
+  {
+   "bg": "light",
+   "headline": "Barkod, toplu fiyat",
+   "accent_words": [
+    "toplu"
+   ],
+   "vo": "Barkodla çalış, fiyatları toplu güncelle, transferi yolda depoyla izle.",
+   "visual": {
+    "type": "shot",
+    "src": "../ekranlar/noyansis-erp/web_stok.png",
+    "crop": [
+     40,
+     580,
+     560,
+     940
+    ],
+    "width": 960,
+    "header": "#1F7A5B",
+    "highlight": [
+     44,
+     708,
+     560,
+     808
+    ]
+   }
+  },
+  {
+   "bg": "light",
+   "headline": "Kritik stok önceden görünür",
+   "accent_words": [
+    "Kritik"
+   ],
+   "vo": "Kritik stok, depo ve değer raporları bir dokunuşta.",
+   "visual": {
+    "type": "shot",
+    "src": "../ekranlar/noyansis-erp/web_stok.png",
+    "crop": [
+     40,
+     700,
+     560,
+     1060
+    ],
+    "width": 960,
+    "header": "#1F7A5B",
+    "highlight": [
+     44,
+     827,
+     560,
+     927
+    ]
+   }
+  },
+  {
+   "bg": "bright",
+   "vo": "noyansis.com adresinden erken erişime katıl. Sen stoğu nasıl takip ediyorsun?",
+   "pad": 1.4,
+   "end": {
+    "icon": "../ekranlar/noyansis/logo.png",
+    "icon_size": 220,
+    "name": "Noyansis ERP",
+    "tagline": "Muhasebe programından daha fazlası",
+    "button": "Erken erişime katıl",
+    "url": "noyansis.com",
+    "question": "Stoğu nasıl takip ediyorsun?",
+    "notes": [
+     "Pilot sürüm. Modül kapsamı satış öncesinde doğrulanır.",
+     "Resmî muhasebe işlemleri ve dönem kapanışları",
+     "mali müşavir kontrolündedir.",
+     "Görüntüler pilot sürümden alınmıştır; veriler demodur."
+    ]
+   }
+  }
+ ]
+}
