@@ -28,6 +28,17 @@
 - Üçüncü taraf içerik yok: haber başlıkları, başka kanalların yayınları, gerçek kişi fotoğrafları, resmî kurum logoları. Kullanıcının üretilmiş afişleri kullanılmaz.
 - KALİTE KAPISI: render öncesi `PREVIEW=1` ile tam boy kareler gözle kontrol edilir (taşma, üst üste binme, okunurluk). Render sonrası `python v2/kontrol.py <mp4>` GEÇTİ olmalı (1080x1920, ses var, 18-40 sn, ilk/son kare parlak, siyah kare yok, -17…-11 LUFS) ve videodan 6 kare alınıp bakılır. Geçmeyen video planlanmaz; neden kullanıcıya yazılır.
 
+## Üst sınıf kontrol listesi (6 Aralık 2026 kullanıcı: "sağlam, üst sınıf olsun") — 8 maddenin hepsi geçmeden video planlanmaz
+1. Kanca: ilk 1 saniyede somut bir dert, rakam ya da durum. Önce 3 kanca adayı yaz, en somut ve en "bu benim derdim" dedirteni seç. "Kolay yönetim", "hepsi bir arada" gibi genel kancalar yasak.
+2. Tek mesaj: video tek bir derde ve tek bir çözüme odaklanır; en fazla 3 özellik gösterilir.
+3. Kanıt: her iddia gerçek ekranda vurgu çerçevesiyle görünür; gösterilemeyen iddia söylenmez.
+4. Okunurluk: 1080 genişlikte ekran yazısı en az ~40 px; kesik/taşan yazı, üst üste binme yok (PREVIEW karelerinde kontrol). Küçük kalan satır için storyboard'da "lens": true (büyüteç) kullanılır.
+5. Ritim: 0,5 sn'den uzun ölü an yok; her 2-4 sn'de görüntü değişir; 20-30 sn ideal, 35 sn üstü yok.
+6. Ses: ASR denetiminde ürün adı, modül adı ve CTA doğru duyuluyor; altyazı sesle birebir.
+7. Kapanış: tek CTA + tek yorum sorusu + site adresi; son kare parlak.
+8. Doğruluk: her cümle o günkü sitede ya da urunler.md'de var; kampanya ve fiyat yok.
+Kullanıcıya giden raporda bu 8 maddenin sonucu tek satırla yazılır (ör. "8/8 geçti").
+
 ## Paylaşım metni (kısa, satış odaklı)
 - Açıklama: 1. satır kanca (videodaki soru) + aranan kelime; 2-3 cümle fayda; "Yorumlara yaz: …?" sorusu; CTA sitede o gün yazan haliyle (şu an "Erken erişime katıl: noyansis.com"); zorunlu uyarılar; görüntü notu ("Görüntüler pilot sürümden alınmıştır; ekranlardaki şirket ve veriler demodur." ya da temsili notu); "Seslendirme yapay zekâ ile yapılmıştır."; 6-8 hashtag.
 - Hashtag ve etiketler: çok aranan kelimeler önce (YouTube TR: "muhasebe" ~109 bin/ay, "muhasebe programı" ~25 bin, "ön muhasebe" ~18 bin ve yükselişte), sonra konu (#stoktakibi, #eFatura, #KOBİ …), sonra #NoyansisERP #Noyansis. YouTube: 8-10 etiket, kategori SCIENCE_TECHNOLOGY, başlık "<kanca> | Noyansis ERP". TikTok başlığı aynı kanca.

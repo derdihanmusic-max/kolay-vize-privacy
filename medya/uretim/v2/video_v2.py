@@ -169,6 +169,25 @@ class Scene:
             self.card, self.sc, self.pad, self.hh = card_from_shot(
                 v["src"], v.get("crop"), v.get("width", 900), border=None, header=hexc(v["header"])[:3] if v.get("header") else None)
             self.hl = v.get("highlight")
+            self.lens = None
+            if self.hl and v.get("lens", False):  # büyüteç: vurgulanan satır telefonda okunur boyda
+                src = Image.open(v["src"]).convert("RGB")
+                x0, y0, x1, y1 = self.hl
+                pd = 6
+                reg = src.crop((max(x0 - pd, 0), max(y0 - pd, 0), min(x1 + pd, src.width), min(y1 + pd, src.height)))
+                lw = v.get("lens_width", 980)
+                reg = reg.resize((lw - 20, int(reg.height * (lw - 20) / reg.width)), Image.LANCZOS)
+                pad = 40
+                L = Image.new("RGBA", (reg.width + 20 + pad * 2, reg.height + 20 + pad * 2), (0, 0, 0, 0))
+                sh = Image.new("RGBA", L.size, (0, 0, 0, 0))
+                ImageDraw.Draw(sh).rounded_rectangle([pad, pad + 16, pad + reg.width + 20, pad + reg.height + 36], 30,
+                                                     fill=(10, 20, 40, 120))
+                L = Image.alpha_composite(L, sh.filter(ImageFilter.GaussianBlur(20)))
+                ImageDraw.Draw(L).rounded_rectangle([pad, pad, pad + reg.width + 19, pad + reg.height + 19], 30,
+                                                    fill=self.acc)
+                face = reg.convert("RGBA"); face.putalpha(rounded_mask(reg.size, 22))
+                L.alpha_composite(face, (pad + 10, pad + 10))
+                self.lens = L
         self.static = self.bg.copy()
         self.head_bottom = self._head_bottom()
 
@@ -248,6 +267,13 @@ class Scene:
             g = 14 * (1 - p) + 6 * math.sin((t - 0.45) * 6) ** 2
             d = ImageDraw.Draw(img)
             d.rounded_rectangle([X0 - g, Y0 - g, X1 + g, Y1 + g], 22, outline=self.acc, width=8)
+            if self.lens is not None and t > 0.95:
+                q = ease_back((t - 0.95) / 0.35)
+                sc = 0.8 + 0.2 * min(q, 1.05)
+                L = self.lens.resize((int(self.lens.width * sc), int(self.lens.height * sc)), Image.BILINEAR)
+                ly = Y1 + 20 if Y1 + 20 + L.height <= avail_bot + 40 else Y0 - 20 - L.height
+                ly = int(min(max(ly, avail_top - 20), avail_bot + 40 - L.height) + (1 - min(q, 1)) * 60)
+                img.alpha_composite(L, ((W - L.width) // 2, ly))
 
     def draw_cards(self, img, t):
         v = self.s["visual"]
