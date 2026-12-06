@@ -1,7 +1,7 @@
 # Noyansis günlük sosyal medya videoları
 
 ## Ne, ne zaman
-- SATIŞ ODAĞI (6 Aralık 2026 kullanıcı kararı): yalnız Noyansis ERP. Her gün (hafta sonu dahil) 2 ERP videosu: 10:00 ve 18:00 (Europe/Istanbul). Fonrunch, DİLLİ, Kolay Vize, Piges One, Golrunch, OpBo ve diğer uygulamalar kullanıcı yeniden isteyene kadar videoya girmez.
+- SATIŞ ODAĞI (6 Aralık 2026 kullanıcı kararı): yalnız Noyansis ERP. Her gün (hafta sonu dahil) TEK ERP videosu: 10:00 (Europe/Istanbul) (6 Aralık 2026 kullanıcı: "günde tek video at"). Fonrunch, DİLLİ, Kolay Vize, Piges One, Golrunch, OpBo ve diğer uygulamalar kullanıcı yeniden isteyene kadar videoya girmez.
 - Her video Instagram Reels + TikTok + YouTube Shorts tek gönderi, Metricool markası `noyansis` (blogId 7718336).
 - SINIR KONTROLÜ: Kullanıcı Metricool ücretsiz planında (ayda 20 yayın). Her çalışmada getScheduledPosts ile bu ay yayınlanmış + planlanmış gönderileri say (taslaklar sayılmaz). Toplam 20'ye ulaşacaksa sınırı aşan videoyu PLANLAMA; videoyu ve hazır başlık/açıklama/etiket paketini kullanıcıya gönder ve kısaca 'ücretsiz plan sınırı doldu, ücretli plana geçince otomatik devam' de. Toplam 15'e ulaştığında kullanıcıya bir kez hatırlat. Kullanıcı ücretli plana geçtiğini söyleyince bu madde kaldırılır.
 
@@ -11,8 +11,8 @@
 - Uydurma özellik, sahte rakam, fiyat yazılmaz. Sitede "planlanan" ya da "pilot" denen modül hazır ya da satışta gibi anlatılmaz ("pilot", "yakında" diye anlatılabilir).
 - Sitedeki zorunlu uyarılar açıklamaya eklenir (şu an: pilot sürüm / modül kapsamı satış öncesinde doğrulanır; resmî muhasebe işlemleri ve dönem kapanışları mali müşavir kontrolündedir).
 
-## Açı ve kitle (her gün iki farklı açı)
-- 10:00 ve 18:00 aynı gün aynı açıyı/kitleyi kullanmaz; önceki ERP gönderilerinin kancasını, sahne sırasını ve kırpımlarını tekrar etmez (Metricool'daki geçmiş metinlere bak).
+## Açı ve kitle (her gün yeni açı)
+- Arka arkaya iki gün aynı açıyı/kitleyi kullanma; önceki ERP gönderilerinin kancasını, sahne sırasını ve kırpımlarını tekrar etmez (Metricool'daki geçmiş metinlere bak).
 - Açı havuzu (sırayla dön, sitede yeni modül çıktıysa öne al): stok ve depo; hal / kantar / mal kabul; mali müşavir (fiş, yevmiye, muavin, mizan, dönem kilidi, toplu eşleme); e-Belge (e-Fatura / e-Arşiv, gelen e-fatura, kontör); finans (kasa-banka-POS, krediler, teminat mektupları, çek-senet, kur değerlemesi, nakit akışı); günlük ana panel; çevrimdışı çalışma ve yönetim (kullanıcı/rol, şirket/şube/dönem); sitedeki yeni modüller.
 - Kitle dönüşümü: esnaf/KOBİ sahibi, muhasebeci/mali müşavir, hal ve yaş meyve-sebze işletmesi, depo/stok sorumlusu.
 
@@ -34,6 +34,6 @@
 - Yapay zekâ etiketleri: gerçek ekranlı videoda Instagram isAiGenerated, TikTok isAigc, YouTube isAiGeneratedContent false (seslendirme notu açıklamada); temsili görselli videoda Instagram ve TikTok true, YouTube false.
 
 ## Teslim
-- Video medya/noyansis-erp-YYYY-MM-DD-<saat>.mp4 (ör. -10, -18) olarak bu depoya gönderilir; Metricool raw.githubusercontent.com adresinden çeker (adresin 200 döndüğü doğrulanır).
+- Video medya/noyansis-erp-YYYY-MM-DD.mp4 olarak bu depoya gönderilir; Metricool raw.githubusercontent.com adresinden çeker (adresin 200 döndüğü doğrulanır).
 - Haftalık (pazartesi çalışmasında): Metricool'dan son 7 günün TikTok/Instagram izlenme, ortalama izleme süresi ve 3 sn geçme oranı alınır; en iyi ve en kötü açı kullanıcıya tek satırla bildirilir, iyi açılar sıraya öne alınır.
 - Eski VIKKI tabanlı örnekler (sahneler_*_ornek.py, vikki_gorev_*_ornek.json) yalnız arşivdir; günlük üretim v2 ile yapılır.
