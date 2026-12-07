@@ -13,6 +13,7 @@ Noyansis: İzmir merkezli bağımsız yazılım stüdyosu. Windows için kurumsa
 - Premium (Portföy Zekâ Laboratuvarı): yoğunlaşma matematiği (HHI, etkin pozisyon), veri güveni ve kapsama, varlık sınıfı ve kur hassasiyeti, kişisel yoğunlaşma sınırı, stres laboratuvarı ve kayıp bütçesi, Monte Carlo hedef simülatörü, borsalar arası kıyas, tarihsel değerleme. Premium önizlemede analiz yapısı açık, sayısal sonuçlar kilitli.
 - Konumlandırma (fonrunch.com): piyasa terminali değil, aracı kurum değil, tahmin makinesi değil; kişisel finansal teşhis ürünü. "Rapor, rakamı değil anlamını gösterir."
 - Zorunlu uyarı: "Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir." Piyasa verisi görünen ekranlarda: "Piyasa verileri gösterge niteliğindedir, gecikmeli olabilir."
+- YAKINDA (kullanıcı, 7 Aralık 2026): mum istatistiği, hatırlatıcı ve tetikleyici eklendi; henüz fonrunch.com ve Play'de görünmüyor, "yakında" diye anlatılır. Ayrıntı yalnız kullanıcının gönderdiği ekranlardan (ekranlar/fonrunch/yeni_*.png).
 - Öne çıkarılmaz: "Satış yakında" olan Portföy Check-Up ve Kişisel Senaryo Paketi.
 
 ## DİLLİ (klasör: dilli)
